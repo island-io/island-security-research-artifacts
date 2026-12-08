@@ -1,0 +1,292 @@
+client_id,tier,snapshot_status,status_checked
+2d2f21eb-82d4-497a-9545-37e2a851e61f,A,live (sign-in page),2026-11
+30201468-b0f5-481e-b299-ca990be46972,A,live (sign-in page),2026-11
+e05264ca-371e-4f18-a449-6aa7446b1621,A,live (sign-in page),2026-11
+901b4323-f24e-4af4-884f-2faa6ac5931e,A,live (sign-in page),2026-11
+3f6a436b-cf86-4960-a6f7-ae13157a8d6b,A,live (sign-in page),2026-11
+1641604a-2cab-4eb6-aa51-7ad52dc844c0,A,live (sign-in page),2026-11
+7d755961-ed4b-4bc7-8835-1a0bb7951274,B,gone (not resolvable via /common),2026-11
+d6628cfa-e3b3-4911-8286-25697bbdfa46,B,gone (not resolvable via /common),2026-11
+daad8dc6-5f64-4193-883f-025cbe6e816c,B,gone (not resolvable via /common),2026-11
+37d255d4-f16e-48e0-8a07-4941c924df7a,B,gone (not resolvable via /common),2026-11
+b0eb895f-eb41-416b-86f8-f8e52dc1c6ca,B,gone (not resolvable via /common),2026-11
+4662244a-dae5-40f9-907a-5ded8c7f83b0,B,gone (not resolvable via /common),2026-11
+a5c64ed8-3977-428b-8490-364734ad6001,B,gone (not resolvable via /common),2026-11
+f0026b1e-3f09-41ab-9d37-c582ae096f62,B,gone (not resolvable via /common),2026-11
+40e73f15-6b7b-4e97-bb34-7334bf9b1033,B,gone (not resolvable via /common),2026-11
+fecc658c-7b1f-4e51-90e3-46d45d7d8268,B,gone (not resolvable via /common),2026-11
+d4ae9033-846a-4197-9f33-698590660ff1,B,AADSTS5000224,2026-11
+759af070-89c6-485b-b76e-9796d2846063,B,AADSTS5000224,2026-11
+7510661f-bc8d-4f64-9e8a-2318da11fcd7,B,gone (not resolvable via /common),2026-11
+07a289f5-2168-46c1-9eb8-53a8d47737ad,B,gone (not resolvable via /common),2026-11
+6c1a6f45-915e-45cc-a444-24933b309723,B,live (sign-in page),2026-11
+4c3b574a-47d6-46ee-bd46-9c032271fbed,B,live (sign-in page),2026-11
+a0d415be-9592-47a1-9443-e6b63d81f43f,B,live (sign-in page),2026-11
+21955b9d-0143-481d-97fc-0546e254faa1,B,live (sign-in page),2026-11
+d5fa10ee-be35-4111-813f-ea530d1696d1,B,live (sign-in page),2026-11
+808f09fa-f24c-4844-aef2-19d6f8bb4bcf,B,live (sign-in page),2026-11
+5c5dfc75-d0aa-4d86-86b4-efde12872910,B,live (sign-in page),2026-11
+eba45adb-e4af-4cc5-8cdb-3d25b8bba9b7,B,live (sign-in page),2026-11
+181233e9-3320-47f6-a60f-1aec92124cda,B,live (sign-in page),2026-11
+97c21f57-c623-4162-a5a0-2192615a9a03,B,live (sign-in page),2026-11
+18c000e4-4efa-4f9e-a49d-bf8190eb3ece,B,live (sign-in page),2026-11
+9edad921-4d1e-4bb7-be20-88eadc8f615f,B,live (sign-in page),2026-11
+fde59504-21a6-4896-a929-8391165f7800,B,live (sign-in page),2026-11
+ff8ae3ab-1f7b-48e4-9f20-c4d05468296b,B,live (sign-in page),2026-11
+c3e9ad6b-793d-4cf7-8644-007930172a82,B,live (sign-in page),2026-11
+6e515358-7c53-4871-9284-0998d1cd62fd,B,live (sign-in page),2026-11
+ea686e19-866f-4bca-836b-fb922dc90e06,B,live (sign-in page),2026-11
+c120109d-6d6b-40b7-b418-04b6e5b186a0,B,live (sign-in page),2026-11
+e2334627-d225-4729-9b30-f206f7026c08,B,live (sign-in page),2026-11
+d60fb5a0-536c-4c2e-af49-efcff9ea9f47,B,live (sign-in page),2026-11
+c4305d7a-bbf8-41aa-acac-f9d0790049ff,B,live (sign-in page),2026-11
+b0eda461-9a74-47a0-b5e6-45b67a80cfb6,B,live (sign-in page),2026-11
+7b8fd7f8-92b0-4344-a0b7-5a82b80918a3,B,live (sign-in page),2026-11
+470a1ad8-1b89-4949-86cd-bec8e327c2a4,B,live (sign-in page),2026-11
+7047ba07-254b-49e6-8c24-a4bf2024f020,B,live (sign-in page),2026-11
+9156a18c-e057-40a9-b8da-6c3154159f6e,B,live (sign-in page),2026-11
+b4b2c9d3-80f1-473d-bdae-49b381d97705,B,live (sign-in page),2026-11
+b47b66e4-2774-426b-b65e-8c1a8a5ed550,B,live (sign-in page),2026-11
+22bf35eb-ab24-4faf-8de4-cb72e8491ba8,B,live (sign-in page),2026-11
+ea90b71f-8888-4bf1-b7d3-494607bf3dc5,B,live (sign-in page),2026-11
+4aa735aa-a6e6-4cb4-b62f-24bcaa59da19,B,live (sign-in page),2026-11
+b4fc1420-d4a4-4806-8f3e-3949a4a58bdf,B,live (sign-in page),2026-11
+82071981-1922-4c17-8dd3-2ddc8043f9f2,B,live (sign-in page),2026-11
+65f21e04-d30b-43c2-abd6-a25f4284c274,B,live (sign-in page),2026-11
+ce0569ad-efb1-4a6a-85fe-6d5b7b47cfd0,B,live (sign-in page),2026-11
+c4083028-b04a-47d4-9804-1a0fb7d0cdb8,B,live (sign-in page),2026-11
+c4a72d64-bf8a-45ee-82fe-4720178c0097,B,live (sign-in page),2026-11
+7ec8a861-8c85-4ad2-ab90-bf84b77fdeaa,B,live (sign-in page),2026-11
+1c4f1e26-875f-4fd5-8553-805461389882,B,live (sign-in page),2026-11
+f60011c5-5701-4a28-a54e-e6fbe5923e02,B,live (sign-in page),2026-11
+a61f3cbd-f101-4600-8bb2-c2b18e44d2a6,B,live (sign-in page),2026-11
+b8240062-d733-4c15-a26f-3dd1e1f54050,B,live (sign-in page),2026-11
+06ab1089-f856-47c3-ba18-b3248d6deeba,B,live (sign-in page),2026-11
+3bc95f20-44d8-4231-93af-6a59435d08ee,B,live (sign-in page),2026-11
+3749ca5b-cb62-41db-a7a9-78aa1404fd55,B,live (sign-in page),2026-11
+b1181d70-5f65-4bc3-9d22-1e231e15c3a6,B,live (sign-in page),2026-11
+bf4a9699-fac4-4b4f-9c57-24eedadd8bef,B,live (sign-in page),2026-11
+31252932-6b80-4364-95a3-234697a64655,B,live (sign-in page),2026-11
+0da75be5-0770-44df-9471-da751402353d,B,live (sign-in page),2026-11
+c1086c6d-796b-4a71-a7be-ba65765a06df,B,live (sign-in page),2026-11
+c7a04ee1-1bd1-4e2f-884e-4003ad42c2b5,B,live (sign-in page),2026-11
+b1c3c3c9-af6d-4618-89bd-c2735673b971,B,live (sign-in page),2026-11
+5573e68c-fe20-4dcf-abe9-aec6dea8e7ec,B,live (sign-in page),2026-11
+8e1f1d30-ad29-4a0b-916d-ed3cacf6e5dc,B,live (sign-in page),2026-11
+7c8cc1d5-b749-4b2d-947a-40e4b8c56592,B,live (sign-in page),2026-11
+fa9cbeed-ab11-4862-8dc4-c8b0ab255adb,B,live (sign-in page),2026-11
+ad055d76-ae2d-4e38-8590-a35fc236f908,B,live (sign-in page),2026-11
+33b02f90-2dbd-493a-9816-c964f18c0eba,B,live (sign-in page),2026-11
+ed1e4774-f799-4c80-b37d-6df36ebb0867,B,live (sign-in page),2026-11
+e39a6a01-323a-40aa-b1d8-ab140d678ea1,B,live (sign-in page),2026-11
+1fc685a6-9d67-409c-b183-ceb852820294,B,live (sign-in page),2026-11
+c80c0623-3e7a-4f57-99b7-5aa426a561f7,B,live (sign-in page),2026-11
+7c39b6a1-ac7d-4cce-ab38-09ea420f5cd8,B,live (sign-in page),2026-11
+62945bc0-6165-4e2d-8112-2e4b4b1c50e7,B,live (sign-in page),2026-11
+ccd6ba43-0f43-44c9-b3fb-aaba8a9008ea,B,live (sign-in page),2026-11
+547870f1-821c-4876-b68c-aa6ad59aaf93,B,live (sign-in page),2026-11
+fd85488e-458f-4065-8135-3ce124380f3a,B,live (sign-in page),2026-11
+5bb8dd29-7433-4a20-944b-462e932359c5,B,live (sign-in page),2026-11
+16f89e95-aa02-43eb-901d-d58fd55471d8,B,live (sign-in page),2026-11
+0371b42a-03d1-457d-800c-7300933a60f2,B,live (sign-in page),2026-11
+ff48de22-9a64-48ac-8f57-351d0e7ed6cc,B,live (sign-in page),2026-11
+6b0a03bb-0a13-43e7-a582-9f4e62d47621,C,gone (not resolvable via /common),2026-11
+272db225-de13-42a2-867d-ef3b286ba707,C,gone (not resolvable via /common),2026-11
+b21bb118-f360-4c9a-8a8e-c8dc242fa7d8,C,gone (not resolvable via /common),2026-11
+6cd42500-f1f8-43bd-92c1-42d230ae1584,C,gone (not resolvable via /common),2026-11
+2b5f9e74-57e3-43fd-b243-8140341672b8,C,gone (not resolvable via /common),2026-11
+2ee87b99-5db3-45bf-b14a-99855a91a6ac,C,AADSTS5000224,2026-11
+0ef1e986-1ba5-4783-9f09-3ca0c46d0e44,C,AADSTS5000224,2026-11
+f2df02e9-da28-46b4-882a-d891e6deba81,C,gone (not resolvable via /common),2026-11
+e7335ce0-3a62-4ab6-916b-d969d5c31f94,C,gone (not resolvable via /common),2026-11
+bc00d1d8-e7d8-466f-8329-0b657814811b,C,gone (not resolvable via /common),2026-11
+8d55059a-24e2-4ceb-bba8-1f8090042c2c,C,gone (not resolvable via /common),2026-11
+e6d16639-b1e0-46d1-814c-81334547e22d,C,gone (not resolvable via /common),2026-11
+92979189-b5b0-40b1-a7e9-7039a330648c,C,AADSTS5000224,2026-11
+be3dfc34-571a-4c98-9445-b256036f31f6,C,live (sign-in page),2026-11
+e8b5d4c0-d64d-4008-8cbd-de89708fe0a3,C,live (sign-in page),2026-11
+f357d347-4712-4aa6-93d3-cf77feb11c0c,C,live (sign-in page),2026-11
+cf9fbfe3-ee35-4a0d-aac9-cb29ff085a8f,C,live (sign-in page),2026-11
+9efc40f9-9ec0-48d7-a030-7c64b27ff043,C,live (sign-in page),2026-11
+407937de-94c9-4081-be3f-f4449e40b84c,C,live (sign-in page),2026-11
+6959d523-56f7-45aa-ac7d-628afbd9cb98,C,live (sign-in page),2026-11
+759b51c1-fdfa-4c72-b3bb-fe4a60f12601,C,live (sign-in page),2026-11
+f43ad8a6-b80c-4ed0-84e7-7360a2e4c5f8,C,live (sign-in page),2026-11
+910c14e4-fbc5-40e5-9431-3a13a0d8dd10,C,live (sign-in page),2026-11
+01751bf9-0d1e-4317-84f0-adbaad6c4628,C,live (sign-in page),2026-11
+e9a605dd-6331-414c-926e-64969b21885c,C,live (sign-in page),2026-11
+96ad33d7-f814-4782-a7bc-73a82b28533b,C,live (sign-in page),2026-11
+57b8c81f-1d9a-42fe-8ba5-2262822d7291,C,live (sign-in page),2026-11
+8df89043-6847-4edf-b67e-2c22300d8cf5,C,live (sign-in page),2026-11
+51862fa7-e3b4-46de-abe2-20ff31967dd6,C,live (sign-in page),2026-11
+24cadf55-a6f6-4053-95a6-ed02366e13e4,C,live (sign-in page),2026-11
+5acf3ceb-a8c7-4ea9-a8ad-102b2edc104f,C,live (sign-in page),2026-11
+59f8cabc-23c8-4625-9c8b-7b680af028a7,C,live (sign-in page),2026-11
+df39330c-51b7-4b89-8b43-4e1873e5b7b3,C,live (sign-in page),2026-11
+0ff8b983-f5c9-488c-9a8a-46aaf13599c0,C,live (sign-in page),2026-11
+ad793a51-a8e0-4eda-9d7f-749857bb0929,C,live (sign-in page),2026-11
+d226d8c7-4e43-475e-8a07-95d456201c5b,C,live (sign-in page),2026-11
+23200eb0-fc63-4e41-8916-2f2efee2a542,C,live (sign-in page),2026-11
+d8e315b3-5144-4aa4-8372-ba0d01779d54,C,live (sign-in page),2026-11
+6898a346-a808-4582-b40b-22a11ccb8427,C,live (sign-in page),2026-11
+87277574-4aea-42ed-bb05-82f2d8d0a064,C,live (sign-in page),2026-11
+7fb73f93-5cf7-4308-bc1f-cf3c0426af1e,C,live (sign-in page),2026-11
+4a870a07-fdc1-44e5-a8c2-b0b311c86212,C,live (sign-in page),2026-11
+63cc0a05-fe3a-4f21-bc29-657b17ca6d22,C,live (sign-in page),2026-11
+e712ab27-bd98-4c68-a89d-b6d432be6ab5,C,live (sign-in page),2026-11
+d597dfb5-979f-4052-bc4f-8c4754dc6ee7,C,live (sign-in page),2026-11
+dcd195f1-4b01-42f3-a478-99891ed6b9db,C,live (sign-in page),2026-11
+dae09429-8fc6-456e-812b-c99e857b12b7,C,live (sign-in page),2026-11
+4e12cc85-2c69-4e96-ac84-542a9894cd93,C,live (sign-in page),2026-11
+b68311da-4e44-4e99-bedc-7877e28bdb5f,C,live (sign-in page),2026-11
+2a24433c-b145-4126-91f0-6e17b7111b50,C,live (sign-in page),2026-11
+e319b9da-9672-47e8-9142-f8ba6f18b118,C,live (sign-in page),2026-11
+4469cd50-9cd0-4470-8453-689b2f66dae3,C,live (sign-in page),2026-11
+03014a30-7099-44b0-95e6-9c4e70f3dd44,C,live (sign-in page),2026-11
+767b20e8-4c0a-4c72-abef-95e6573454cf,C,live (sign-in page),2026-11
+7d58e644-1e85-4abe-a088-5aa462129f3d,C,live (sign-in page),2026-11
+efde0c6c-e20f-47e7-ad04-bbde596f8618,C,live (sign-in page),2026-11
+7c706a54-e53d-475e-8446-4e6188c80ca6,C,live (sign-in page),2026-11
+6714193c-e7e6-48a5-b5bc-5fc484ae6370,C,live (sign-in page),2026-11
+e337cc05-9fd5-47dc-acfe-7f7050258540,C,live (sign-in page),2026-11
+bea2cb36-024a-492c-b71a-cc4819924447,C,live (sign-in page),2026-11
+068b962b-7eab-47b4-be48-d002fdf71a5b,C,live (sign-in page),2026-11
+8bc30c04-a48f-40f6-9a60-4e191e395860,C,live (sign-in page),2026-11
+e83f6758-3ebd-4511-8f34-085ec85b25e5,C,live (sign-in page),2026-11
+d7834cdd-6c96-4fb1-8f7e-0aec0e45a68f,C,live (sign-in page),2026-11
+a5f6b1fd-11a5-49ff-9cba-83397faad35c,C,live (sign-in page),2026-11
+aaa84705-3e5f-43c6-b83c-ccf099c13827,C,live (sign-in page),2026-11
+8d68ca97-58e9-4174-8e35-4ba29b6160e8,C,live (sign-in page),2026-11
+6a357e06-324c-49de-86b8-ea20d24ae2be,C,live (sign-in page),2026-11
+ae22aa49-8dde-469f-9691-bfbe9d024b1b,C,live (sign-in page),2026-11
+1d5d482c-d401-489c-9db3-807c082d71d5,C,live (sign-in page),2026-11
+8ae44dd2-2a34-4a48-a40b-8b053f986722,C,live (sign-in page),2026-11
+b4e234f0-a6ac-4c58-b810-6d9e7239da90,C,live (sign-in page),2026-11
+cd3f93f4-6c75-48bf-b33f-02aa24b3041f,C,live (sign-in page),2026-11
+be7da414-e670-449e-8afa-92350de1aeba,C,live (sign-in page),2026-11
+258df402-7e33-453c-92ba-523aa0148d40,C,live (sign-in page),2026-11
+82bfaee1-acee-4f2c-a69c-899b7c98c7a9,C,live (sign-in page),2026-11
+51684099-3527-438d-9dfa-d33cbe3ad4c2,C,live (sign-in page),2026-11
+61f08ea7-bc63-4ca3-871d-7a84b2804533,C,live (sign-in page),2026-11
+d17734ed-9790-4cf5-94e5-252efe926eab,C,live (sign-in page),2026-11
+8c40c781-77f7-4329-9cfe-5b6c8ca77f0a,C,live (sign-in page),2026-11
+76659141-ced2-457e-a1a0-02bbbad644d3,C,live (sign-in page),2026-11
+28239f7f-6371-4f40-b21a-da20d451b656,C,live (sign-in page),2026-11
+926b1606-aa34-4b68-bddc-8fe537ff0480,C,live (sign-in page),2026-11
+44e94fb9-0917-4b50-8eb7-83e98b865615,C,live (sign-in page),2026-11
+cc71919b-6c65-4a6b-aa76-24ea366952bb,C,live (sign-in page),2026-11
+d101f412-8c63-40eb-98e9-a6ea853ad107,C,live (sign-in page),2026-11
+cab17d58-7a43-45aa-80ba-c827d3366df6,C,live (sign-in page),2026-11
+1b6a9ca6-ff83-4745-90d1-78640403396e,C,live (sign-in page),2026-11
+b5264275-2552-4683-9632-b2d24f346bd0,C,live (sign-in page),2026-11
+f8c5016e-5ec0-4b61-8bb0-17d172295076,C,live (sign-in page),2026-11
+b25235af-96e7-447d-a7c5-fe135e851238,C,live (sign-in page),2026-11
+1c89e7d5-8e4d-4d21-a1f0-60abd4bf6bf1,C,live (sign-in page),2026-11
+e360e296-4a6b-433e-9a63-4f216702564b,C,live (sign-in page),2026-11
+db33fe42-bf76-4afe-a2b3-1587ca714424,C,live (sign-in page),2026-11
+58e27996-685f-4113-bbe1-242cbc8643e5,C,live (sign-in page),2026-11
+f452a51c-023f-46f0-b275-bf4e82d9de64,C,live (sign-in page),2026-11
+a89ac2d7-e742-4587-ba05-de6099bd6093,C,live (sign-in page),2026-11
+bdd8f642-2dd2-4ef7-a001-78f7aca6feeb,C,live (sign-in page),2026-11
+51ff4645-61ad-4443-ad44-ff76556bf639,C,live (sign-in page),2026-11
+cdcb7c6d-672a-4cad-8c33-636e8f84d4d1,C,live (sign-in page),2026-11
+1875d1dc-d080-47b1-94e7-67c74313fb4b,C,live (sign-in page),2026-11
+76323458-7c48-4ba3-bbf5-117a19f22ae8,C,live (sign-in page),2026-11
+e641cacd-7a5f-4101-9cfc-e3e73e391263,C,live (sign-in page),2026-11
+9128b19e-db5c-4a18-983d-77c7db008443,C,live (sign-in page),2026-11
+bbf152a9-658c-4852-9e9d-3e7485d3a414,C,live (sign-in page),2026-11
+fb96bf7d-783b-4704-9466-8396b7b14162,C,live (sign-in page),2026-11
+ca096633-1b33-4955-8dc0-1b4575112025,C,live (sign-in page),2026-11
+10346d4f-a60c-48d0-8e09-7adc15971d14,C,live (sign-in page),2026-11
+6522a75a-da09-426f-b2aa-b8ce28add0cc,C,live (sign-in page),2026-11
+8a2db65e-4873-432f-9208-48932bf9211e,C,live (sign-in page),2026-11
+685dbf67-7b56-4ce1-9c61-911c3d4ba107,C,live (sign-in page),2026-11
+682c34a5-6820-4a23-b684-767e263c18c7,C,live (sign-in page),2026-11
+123df4bf-0496-4c87-a806-d6d7f6f40ec3,C,live (sign-in page),2026-11
+5a3b7dd7-c053-4f06-85c2-aaf9f402db7c,C,live (sign-in page),2026-11
+745d32cd-5787-4fac-84fb-282276e72498,C,live (sign-in page),2026-11
+d23f4839-1598-4627-af94-e08e7e003d6c,C,live (sign-in page),2026-11
+014d573d-8910-4760-be1f-2596aa784358,C,live (sign-in page),2026-11
+47f3a488-8aca-4716-a5cf-7cc351b4e515,C,live (sign-in page),2026-11
+0b6e408e-87bb-4744-9f6c-cdfa10e20053,C,live (sign-in page),2026-11
+58f6e155-5fc9-4a99-86f9-a43f6830fe97,C,live (sign-in page),2026-11
+c7d2300e-1fd8-4c8b-bdac-5b6e10e6e0e7,C,live (sign-in page),2026-11
+9a36eaa2-cf9d-4e50-ad3e-58c9b5c04255,public,gone (not resolvable via /common),2026-11
+89430f84-6c29-43f8-9b23-62871a314417,public,gone (not resolvable via /common),2026-11
+440f4886-2c3a-4269-a78c-088b3b521e02,public,gone (not resolvable via /common),2026-11
+c752e1ef-e475-43c0-9b97-9c9832dd3755,public,gone (not resolvable via /common),2026-11
+6755c710-194d-464f-9365-7d89d773b443,public,gone (not resolvable via /common),2026-11
+3cc07cb4-dba8-4051-82cd-93250a43b53b,public,gone (not resolvable via /common),2026-11
+8c659c19-8a90-49b0-a9f1-15aeba3bb449,public,AADSTS5000224,2026-11
+bc618bf4-c6d1-4653-8c4d-c6036001b226,public,AADSTS5000224,2026-11
+6efe57d9-b00a-4091-b861-a16b7368ab11,public,AADSTS5000224,2026-11
+f73c6332-4618-4b9d-bcd4-c77726581acd,public,gone (not resolvable via /common),2026-11
+6fae87b3-3a0f-4519-8b56-006ba50f62c4,public,gone (not resolvable via /common),2026-11
+1b6f59dd-45da-4ff7-9b70-36fb780f855b,public,AADSTS5000224,2026-11
+00afba72-9008-454f-bbe6-d24e743fbe73,public,AADSTS5000224,2026-11
+a68c61ee-6185-4b36-bc59-1dca946d95cb,public,AADSTS5000224,2026-11
+6ef7853e-61e3-4265-af74-b197f5230b19,public,AADSTS5000224,2026-11
+981f26f8-00c9-407a-9fd9-058d374656f8,public,AADSTS5000224,2026-11
+606c8066-a5a1-4b1d-a003-15125329b1f2,public,live (sign-in page),2026-11
+cf837940-3310-46a0-8656-09e901994875,chain,live (302 on prompt=none),2026-11
+934b2ae2-2b41-4857-b668-2eb380b8bea0,chain,live (302 on prompt=none),2026-11
+55b41777-5ca1-4447-b9d9-52846f8f5fd2,chain,live (302 on prompt=none),2026-11
+6cc7a964-a92e-44a9-8180-8508cc4f6423,fingerprint,live (redirect on prompt=none),2026-11
+b168000a-51ff-41be-b18b-06f505f271c6,fingerprint,live (redirect on prompt=none),2026-11
+acc9bf50-2235-44cd-a444-5df8ef688ff7,fingerprint,live (redirect on prompt=none),2026-11
+dbf0cdb7-72e8-42db-add6-946fe1e0a3d7,fingerprint,gone (AADSTS50059),2026-11
+8dd5632b-3e77-417d-b5f7-878f4fe7394b,fingerprint,live (redirect on prompt=none),2026-11
+74a6af4f-ed54-4723-93cd-b17c9a11fc69,fingerprint,gone (AADSTS50059),2026-11
+3950c2b8-b2f9-43bd-9fb6-79293935f65b,fingerprint,live (redirect on prompt=none),2026-11
+1aac8d9e-74d5-42c3-89ef-ebe13acc045f,fingerprint,live (redirect on prompt=none),2026-11
+9e56f600-25fe-496b-b65a-50862ab633a1,fingerprint,live (redirect on prompt=none),2026-11
+67e6a463-eeea-4f37-bd47-a84aa657b404,fingerprint,gone (AADSTS50059),2026-11
+268202572189-g3lksrgjr91bctbhd5u5td9ng4e5l3c6.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+268202572189-hkuhossii3l0g4e3kbhdico4vb1q4g72.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+268202572189-lnrbt013vcaq0ru0dd95allnjc6kjkum.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+268202572189-v6oilo3glh61q9t8agiqhtmqggirbmhe.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-3caff663he0o2e906dfam0cm2t54kkik.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-73hnjvjhcilptli7r7cpf7bvig8fcbp6.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-9hbem3jp0e3cnaj366lk5ho40kt4419j.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-hgvoqdh3g76b3a8k5ededfvnflr7hjil.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-jpuddujs0gojrt8eh0ks6n73jn2j4cro.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-kfuj3f1pp86n3ek4f95q032veh5s0gcj.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-laokq5q8381fmgcunq9ht60070ol0ve8.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+904424875402-vm285f202hfvh6dfgof416kako9p2djn.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+509870423921-to0rt459ot700hka36c8ujsjn83iqhc1.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+509870423921-mnck5u73cu9lntlporcd3f5akegkkhoh.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+509870423921-9keuuolv5lrfc290pkbq6ichnscvb92b.apps.googleusercontent.com,google-twin,live (client exists),2026-11
+da3d3e28-9887-4e68-b9f8-dcfc9bd7bdd1,recheck,live (registration check),2026-11
+d897a314-1941-46f2-a13d-5f3292b18a4d,recheck,live (registration check),2026-11
+f206d6e5-e05e-4228-8c2e-771fd93ccd7b,recheck,live (registration check),2026-11
+de5ecb17-cac5-49a1-b259-de84e83ece26,C,consent UI observed,2026-11
+0fdd0988-a98d-45c1-b75a-dffc107f6b15,C,consent UI observed,2026-11
+11f62054-625f-4209-a073-f9494bd83920,C,consent UI observed,2026-11
+133d5baf-1592-44b5-81e1-03f3248779e4,C,consent UI observed,2026-11
+1aa9cec3-89a2-412f-b26c-29f195d9a864,A,consent UI observed,2026-11
+2ff7debb-de95-461d-bcdb-514d4156c247,C,consent UI observed,2026-11
+3396750c-48b2-449d-bf99-d760bfa173fc,C,consent UI observed,2026-11
+4b0449d3-c546-467b-b205-16261f1a3562,A,consent UI observed,2026-11
+830f9634-1547-4143-861f-2c5342052c88,A,consent UI observed,2026-11
+8585bab9-10d8-4ad1-9cc5-b019de2bfd2d,C,consent UI observed,2026-11
+897bc5e5-2c39-48d1-878e-ede5552a2c3d,C,consent UI observed,2026-11
+957a4b78-911f-44dc-9f2f-96432b303c27,C,consent UI observed,2026-11
+a9d9311e-a56b-46e9-a4ae-bc0bbaaed6a9,A,consent UI observed,2026-11
+c177e8bd-7010-456f-990d-ab63c23e5186,C,consent UI observed,2026-11
+ca0082dd-1463-4c56-b282-b4aae268aa0f,A,consent UI observed,2026-11
+cbdbd4f6-e31a-44b8-9f01-0687a8de8298,A,consent UI observed,2026-11
+ebe678e2-e1c9-4e86-8ebf-eb4035d1b2c5,C,consent UI observed,2026-11
+2e10887f-7219-4fe2-b2af-d07963e20321,A,consent UI observed,2026-11
+8e06d20b-49ac-4e45-b3e5-594a9a5db623,A,consent UI observed,2026-11
+a4b0d2a8-49e3-444f-b5ae-ab2671267444,C,consent UI observed,2026-11
+d81ca3ad-7274-447e-86d4-83d25689d330,A,consent UI observed,2026-11
+41016cf4-d94a-44c3-a9bc-e246268a4f3a,C,consent UI observed,2026-11
+8e3e4f30-fe33-4929-9b6a-13f4ab37ef6d,A,consent UI observed,2026-11
+98701350-4a69-459a-bc1e-0aa80f8700bb,A,consent UI observed,2026-11
+c26c0812-c69a-4de3-94d3-6c4064ce5299,C,consent UI observed,2026-11
+e841c275-21bb-4c7b-8aa4-fefdadc108ed,A,consent UI observed,2026-11
+495f0c26-f786-403b-bbfa-2d636575acb8,A,consent UI observed,2026-11
+76b40138-29ec-4fd9-8ff7-d24c1e668849,A,consent UI observed,2026-11
+9d9593d8-08ef-41a0-8830-1d2943569573,A,consent UI observed,2026-11
+1d04d1d0-e718-467a-a31e-f208b37bdc7a,A,consent UI observed,2026-11
+dee6d843-e699-4756-b27e-3da933686705,C,consent UI observed,2026-11
